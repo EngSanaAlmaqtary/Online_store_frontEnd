@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>store | product</title>
+  <link rel="icon" href="">
+  <!-- <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-SgOJa3DmI69IUzQ2PVdRZhwQ+dy64/BUtbMJw1MZ8t5HZApcHrRKUc4W0kG879m7" crossorigin="anonymous"> -->
+  <link rel="stylesheet" href="css/all.min.css">
+  <link rel="stylesheet" href="css/bootstrap.css">
+  <link rel="stylesheet" href="css/style.css">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+</head>
+
+<body>
+  <!-- start header  -->
+  <header>
+    <div class="top-header d-flex  align-items-center py-2 ">
+
+      <div class="container">
+        <div class="row">
+
+          <div class="col-6 col-md-4">
+            <a href="">
+              <img width="150" src="/imgs/logo.png" alt="logo">
+            </a>
+          </div>
+          <div class="col-6 col-md-4">
+            <input type="text" class="form-control" placeholder="اكتب اسم المنتج للبحث عنه">
+          </div>
+
+          <div class="col-md-4 left-header d-flex  align-items-center d-none d-md-flex justify-content-end">
+            <a data-bs-toggle="offcanvas" href="#cart" role="button" aria-controls="offcanvasExample">
+              <span>السلة</span>
+              <i class="fa-solid fa-cart-shopping"></i>
+            </a>
+            <a data-bs-toggle="offcanvas" href="#login" role="button" aria-controls="offcanvasExample">
+              <span>الدخول</span>
+              <i class="fa-solid fa-user"></i>
+            </a>
+
+            <a href="">
+              <span>المفضلة</span>
+              <i class="fa-solid fa-heart"></i>
+            </a>
+
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="buttom-header">
+      <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container">
+          <!-- <a class="navbar-brand" href="#">Navbar</a> -->
+          <button class="navbar-toggler menu-icon" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+            aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <button class="navbar-toggler menu-icon" type="button" data-bs-toggle="offcanvas" href="#cart">
+            <i class="fa-solid fa-cart-shopping"></i>
+          </button>
+
+          <button class="navbar-toggler menu-icon" type="button" data-bs-toggle="offcanvas" href="#login">
+            <i class="fa-solid fa-user"></i>
+          </button>
+
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="index.html">الرئيسية</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="category.html">الحقائب</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="category.html">الأحذية</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="category.html">الهدايا والألعاب</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="category.html">أدوات تجميل</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="category.html">أدوات منزلية</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="category.html">مواد غذائية</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+
+  <div class="container mt-5">
+
+    <nav style="--bs-breadcrumb-divider: '>';" aria-label="breadcrumb">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="#">الرئيسية</a></li>
+        <li class="breadcrumb-item active" aria-current="page">الحقائب</li>
+        <li class="breadcrumb-item active" aria-current="page"> حقائب يد نسائية</li>
+      </ol>
+    </nav>
+
+
+    <div class="row justify-content-end">
+      <div class="col-md-4">
+        <div id="carouselExampleIndicators" class="carousel slide">
+          <div class="carousel-indicators carousel-imges ">
+            <img data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active img-slider"
+              src="/imgs/products/90.jpg" alt="">
+            <img data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" class="img-slider"
+              src="/imgs/products/91.jpg" alt="">
+            <img data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" class="img-slider"
+              src="/imgs/products/92.jpg" alt="">
+            <img data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3" class="img-slider"
+              src="/imgs/products/93.jpg" alt="">
+          </div>
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img src="/imgs/products/90.jpg" class="d-block w-100" alt="...">
+            </div>
+            <div class="carousel-item">
+              <img src="/imgs/products/91.jpg" class="d-block w-100" alt="...">
+            </div>
+            <div class="carousel-item">
+              <img src="/imgs/products/92.jpg" class="d-block w-100" alt="...">
+            </div>
+            <div class="carousel-item">
+              <img src="/imgs/products/93.jpg" class="d-block w-100" alt="...">
+            </div>
+
+          </div>
+
+
+        </div>
+
+      </div>
+      <div class="col-md-7">
+        <img
+          src="A_stylish_logo.png"
+          class="mt-3" alt="bage" width="40%">
+        <h1 class="modal-title fs-5 my-3"> حقيبة يد بنية بتصميم عصري </h1>
+        <p class="product-description">
+          تضفي هذه الحقيبة البنية لمسة من الأناقة على أي إطلالة!
+          مصنوعة من مواد عالية الجودة،
+          تتميز بتصميمها الفريد ومقصورتها الواسعة. تأتي مع حزام كتف قابل للفصل،
+          مما يجعلها مثالية للاستخدام اليومي أو في
+        </p>
+        <div class="quick-reviews mb-3">
+          <span>تقيمات المستخدمين :</span>
+          <div class="starts mb-2 d-inline-flex">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+        </div>
+        <div class="price mb-3">
+          <span>السعر 250$</span>
+          <span>400$</span>
+        </div>
+        <div class="btns d-flex gap-3">
+          <div class="btn-group btns-quantity">
+            <button type="button" class="btn ">+</button>
+            <button type="button" class="btn ">1</button>
+            <button type="button" class="btn ">-</button>
+          </div>
+
+          <div class="d-flex gap-1 add-btn">
+            <button class="btn btn-danger">اضافه الى السلة</button>
+            <button class="btn btn-success">شراء الان</button>
+          </div>
+        </div>
+        <hr>
+
+        <div class="gategory mb-3">
+          <span>التصنيفات</span>
+          <a href="">جوالات سامسونج</a>
+        </div>
+        <div class="share">
+          <span>المشاركة</span>
+          <div class="share-icons d-inline-flex gap-3">
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-whatsapp"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-x-twitter"></i>
+            <i class="fa-brands fa-linkedin-in"></i>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- start special products  -->
+  <div class="container pt-5">
+
+
+    <ul class="nav nav-tabs justify-content-start">
+
+      <li class="nav-item">
+        <a class="nav-link active" aria-current="page" data-bs-toggle="tab" href="#description"> تفاصيل المنتج</a>
+      </li>
+
+
+      <li class="nav-item">
+        <a class="nav-link" data-bs-toggle="tab" href="#rivews">المراجعات</a>
+      </li>
+
+      <li class="nav-item">
+        <a class="nav-link" data-bs-toggle="tab" href="#whatch">تعليمات الشحن</a>
+      </li>
+
+    </ul>
+
+    <div class="tab-content">
+
+      <div class="tab-pane fade mt-5 show active " id="description">
+        <div class="row  row-cols-md-2 flex-column-revers flex-md-row ">
+          <div class="col ">
+            <p>
+              المادة: جلد طبيعي أو صناعي عالي الجودة يتميز بالمتانة وسهولة العناية.
+            </p>
+            <p>
+              الأبعاد:
+              الطول: 30 سم
+              العرض: 15 سم
+              الارتفاع: 25 سم
+              وزن الحقيبة: حوالي 800 جرام
+            </p>
+            <p>
+              التصميم:
+              الشكل: تصميم عصري يجمع بين الأناقة والعملية، مع شكل واسع يسمح بتخزين المحتويات بشكل مريح.
+              المقابض: مزودة بمقبضين قويين للحمل باليد، بالإضافة إلى حزام كتف قابل للتعديل، مما يوفر خيارات متعددة
+              للحمل.
+              الإغلاق: مزودة بسحاب آمن أو مغناطيس يضمن حماية الأغراض الداخلية.
+            </p>
+            <p>
+              الميزات الداخلية:
+              جيوب متعددة: تحتوي على عدة جيوب داخلية لتنظيم المحتويات، بما في ذلك جيب مخصص للهاتف وجيب بسحاب لمحفظة
+              النقود.
+              الديكور: تفصيل معدني أنيق على مقدمة الحقيبة يضيف لمسة من الفخامة.
+              الاستخدامات:
+              مناسبات: مثالية للاستخدام اليومي، العمل، أو الخروج مع الأصدقاء.
+              الأسلوب: يمكن تنسيقها مع ملابس كاجوال أو رسمية.
+            </p>
+            <p>
+              الصيانة:
+              التنظيف: ينصح بتنظيفها بقطعة قماش ناعمة ورطبة.
+              التخزين: يجب تخزينها في مكان جاف وبعيد عن أشعة الشمس المباشرة للحفاظ على جودتها
+
+            </p>
+
+            </p>
+
+          </div>
+          <div class="col col-md-5">
+            <img class="img-fluid" src="/imgs/products/94.jpg" alt="">
+          </div>
+        </div>
+
+      </div>
+      <div class="tab-pane fade mt-5 " id="rivews">
+        <div class="row  flex-column-revers flex-md-row justify-content-start gap-5 m-2">
+          <div class="col col-md-5 review-section">
+            <h3 class="review-title">
+              يسعدنا ابداء رأيكم
+            </h3>
+            <form action="">
+              <div class="mb-3">
+                <label for="" class="form-lable"></label>
+                <input type="text" class="form-control" placeholder="الرجاء ادخال الاسم">
+              </div>
+              <div class="mb-3">
+                <label for="" class="form-lable"></label>
+                <input type="email" class="form-control" placeholder="الرجاء ادخال البريد">
+              </div>
+              <div class="mb-3">
+                <label for="" class="form-lable"></label>
+                <textarea name="" id="" rows="5" class="form-control"></textarea>
+              </div>
+              <button class="btn btn-danger">ارسال البيانات</button>
+            </form>
+
+          </div>
+          <div class="col col-md-5 review-section">
+            <h3 class="review-title">
+              تقيمات العملاء الاكارم
+            </h3>
+            <h3>4.9</h3>
+            <div class="starts mb-2 d-inline-flex">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="review-title">4500 عميل ابدا رأيه بالمنتج</p>
+
+            <div class="d-flex flex-column gap-4">
+              <div class="d-flex align-items-center gap-3">
+                <span>5<i class="fa-solid fa-star"></i></span>
+                <div class="progress flex-grow-1" role="progressbar" aria-label="Animated striped example"
+                  aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-bar progress-bar-striped progress-bar-animated bg-success" style="width: 90%">
+                  </div>
+                </div>
+              </div>
+              <div class="d-flex align-items-center gap-3">
+                <span>4<i class="fa-solid fa-star"></i></span>
+                <div class="progress flex-grow-1" role="progressbar" aria-label="Animated striped example"
+                  aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-bar progress-bar-striped progress-bar-animated" style="width: 89%"></div>
+                </div>
+              </div>
+              <div class="d-flex align-items-center gap-3">
+                <span>3<i class="fa-solid fa-star"></i></span>
+                <div class="progress flex-grow-1" role="progressbar" aria-label="Animated striped example"
+                  aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-bar progress-bar-striped progress-bar-animated" style="width: 75%"></div>
+                </div>
+              </div>
+              <div class="d-flex align-items-center gap-3">
+                <span>2<i class="fa-solid fa-star"></i></span>
+                <div class="progress flex-grow-1" role="progressbar" aria-label="Animated striped example"
+                  aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-bar progress-bar-striped progress-bar-animated" style="width: 70%"></div>
+                </div>
+              </div>
+              <div class="d-flex align-items-center gap-3">
+                <span>1<i class="fa-solid fa-star"></i></span>
+                <div class="progress flex-grow-1" role="progressbar" aria-label="Animated striped example"
+                  aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-bar progress-bar-striped progress-bar-animated" style="width: 60%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <div class="tab-pane fade mt-5 " id="whatch">
+
+        <div class="row row-cols-md-2 flex-column-revers flex-md-row ">
+          <div class="col">
+            <h2 class="review-title text-danger">تعليمات الشحن للاجهزة الالكترونية</h2>
+            <h3 class="review-title"> وقت المعالجة</h3>
+            <p>ايتم معالجة الطلبات خلال 1-3 أيام عمل بعد تأكيد الدفع.
+            </p>
+            <h3 class="review-title">خيارات الشحن:</h3>
+            <p>ا
+              نقدم خيارات شحن متعددة تشمل الشحن العادي
+              والشحن السريع. سيتم عرض خيارات الشحن المتاحة عند إتمام الطلب.
+            </p>
+            <h3 class="review-title"> تتبع الشحنة:</h3>
+            <p>
+              بعد شحن طلبك، ستتلقى بريدًا إلكترونيًا يحتوي على رقم تتبع يمكنك من متابعة حالة شحنتك.
+            </p>
+            <h3 class="review-title"> التوصيل:</h3>
+            <p>
+
+              يستغرق الشحن العادي ما بين 5-7 أيام عمل.
+              الشحن السريع يستغرق 2-3 أيام عمل.
+            </p>
+            <h3 class="review-title"> السياسات:</h3>
+            <p>
+
+              نقوم بشحن الطلبات إلى جميع أنحاء العالم.
+              قد تكون هناك رسوم إضافية عند الشحن الدولي، حسب الوجهة.
+            </p>
+            <h3 class="review-title"> الاتصال بنا:</h3>
+            <p>
+
+              إذا كان لديك أي أسئلة أو استفسارات حول الشحن،
+              لا تتردد في الاتصال بفريق خدمة العملاء لدينا عبر البريد الإلكتروني أو الهاتف.
+            </p>
+          </div>
+          <div class="col">
+            <img class="img-fluid" src="/imgs/shipping.webp" alt="">
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+  <!-- end special products  -->
+
+  <!-- start related product  -->
+  <section class="mt-5">
+    <h2 class=" section-title">منتجات مشابهه</h2>
+    <div class="container">
+      <!-- Slider main container -->
+      <div class="swiper">
+        <!-- Additional required wrapper -->
+        <div class="swiper-wrapper">
+          <!-- Slides -->
+
+          <div class="col product mb-3 bags swiper-slide">
+            <div class="card overflow-hidden">
+              <div class="quick-icons">
+                <a href="#quick-modal" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href=""><i class="fa-solid fa-heart"></i></a>
+                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+              </div>
+              <img src="/imgs/products/43.jpg" alt="product">
+              <div class="product-info">
+                <h3>حقيبة يد نسائية راقية</h3>
+                <p>تصميم أنيق وفاخر مع تفاصيل معدنية ولمسة أنثوية مميزة</p>
+                <div class="starts mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span>السعر 20$</span>
+                  <span>30$</span>
+                </div>
+                <button onclick="alert('تم اضافة المنتج الى السلة بنجاح')" class="btn btn-danger w-100">اضافة الى
+                  السلة</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col product mb-3 bags swiper-slide">
+            <div class="card overflow-hidden">
+              <div class="quick-icons">
+                <a href="#quick-modal" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href=""><i class="fa-solid fa-heart"></i></a>
+                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+              </div>
+              <img src="/imgs/products/37.jpg" alt="product">
+              <div class="product-info">
+                <h3>حقيبة يد نسائية راقية</h3>
+                <p>تصميم أنيق وفاخر مع تفاصيل معدنية ولمسة أنثوية مميزة</p>
+                <div class="starts mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span>السعر 20$</span>
+                  <span>30$</span>
+                </div>
+                <button onclick="alert('تم اضافة المنتج الى السلة بنجاح')" class="btn btn-danger w-100">اضافة الى
+                  السلة</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col product mb-3 bags swiper-slide">
+            <div class="card overflow-hidden">
+              <div class="quick-icons">
+                <a href="#quick-modal" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href=""><i class="fa-solid fa-heart"></i></a>
+                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+              </div>
+              <img src="/imgs/products/45.jpg" alt="product">
+              <div class="product-info">
+                <h3>حقيبة يد نسائية راقية</h3>
+                <p>تصميم أنيق وفاخر مع تفاصيل معدنية ولمسة أنثوية مميزة</p>
+                <div class="starts mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span>السعر 20$</span>
+                  <span>30$</span>
+                </div>
+                <button onclick="alert('تم اضافة المنتج الى السلة بنجاح')" class="btn btn-danger w-100">اضافة الى
+                  السلة</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col product mb-3 bags swiper-slide">
+            <div class="card overflow-hidden">
+              <div class="quick-icons">
+                <a href="#quick-modal" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href=""><i class="fa-solid fa-heart"></i></a>
+                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+              </div>
+              <img src="/imgs/products/32.jpg" alt="product">
+              <div class="product-info">
+                <h3>حقيبة يد نسائية راقية</h3>
+                <p>تصميم أنيق وفاخر مع تفاصيل معدنية ولمسة أنثوية مميزة</p>
+                <div class="starts mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span>السعر 20$</span>
+                  <span>30$</span>
+                </div>
+                <button onclick="alert('تم اضافة المنتج الى السلة بنجاح')" class="btn btn-danger w-100">اضافة الى
+                  السلة</button>
+              </div>
+            </div>
+          </div>
+
+
+          <div class="col product mb-3 bags swiper-slide">
+            <div class="card overflow-hidden">
+              <div class="quick-icons">
+                <a href="#quick-modal" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href=""><i class="fa-solid fa-heart"></i></a>
+                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+              </div>
+              <img src="/imgs/products/60.jpg" alt="product">
+              <div class="product-info">
+                <h3>حقيبة يد نسائية راقية</h3>
+                <p>تصميم أنيق وفاخر مع تفاصيل معدنية ولمسة أنثوية مميزة</p>
+                <div class="starts mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span>السعر 20$</span>
+                  <span>30$</span>
+                </div>
+                <button onclick="alert('تم اضافة المنتج الى السلة بنجاح')" class="btn btn-danger w-100">اضافة الى
+                  السلة</button>
+              </div>
+            </div>
+          </div>
+
+
+          <div class="col product mb-3 bags swiper-slide">
+            <div class="card overflow-hidden">
+              <div class="quick-icons">
+                <a href="#quick-modal" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href=""><i class="fa-solid fa-heart"></i></a>
+                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+              </div>
+              <img src="/imgs/products/29.jpg" alt="product">
+              <div class="product-info">
+                <h3>حقيبة يد نسائية راقية</h3>
+                <p>تصميم أنيق وفاخر مع تفاصيل معدنية ولمسة أنثوية مميزة</p>
+                <div class="starts mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span>السعر 20$</span>
+                  <span>30$</span>
+                </div>
+                <button onclick="alert('تم اضافة المنتج الى السلة بنجاح')" class="btn btn-danger w-100">اضافة الى
+                  السلة</button>
+              </div>
+            </div>
+          </div>
+
+
+          <div class="col product mb-3 bags swiper-slide">
+            <div class="card overflow-hidden">
+              <div class="quick-icons">
+                <a href="#quick-modal" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href=""><i class="fa-solid fa-heart"></i></a>
+                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+              </div>
+              <img src="/imgs/products/63.jpg" alt="product">
+              <div class="product-info">
+                <h3>حقيبة يد نسائية راقية</h3>
+                <p>تصميم أنيق وفاخر مع تفاصيل معدنية ولمسة أنثوية مميزة</p>
+                <div class="starts mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span>السعر 20$</span>
+                  <span>30$</span>
+                </div>
+                <button onclick="alert('تم اضافة المنتج الى السلة بنجاح')" class="btn btn-danger w-100">اضافة الى
+                  السلة</button>
+              </div>
+            </div>
+          </div>
+
+
+          <div class="col product mb-3 bags swiper-slide">
+            <div class="card overflow-hidden">
+              <div class="quick-icons">
+                <a href="#quick-modal" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href=""><i class="fa-solid fa-heart"></i></a>
+                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+              </div>
+              <img src="/imgs/products/16.jpg" alt="product">
+              <div class="product-info">
+                <h3>حقيبة يد نسائية راقية</h3>
+                <p>تصميم أنيق وفاخر مع تفاصيل معدنية ولمسة أنثوية مميزة</p>
+                <div class="starts mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span>السعر 20$</span>
+                  <span>30$</span>
+                </div>
+                <button onclick="alert('تم اضافة المنتج الى السلة بنجاح')" class="btn btn-danger w-100">اضافة الى
+                  السلة</button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+        <!-- If we need pagination -->
+        <!-- <div class="swiper-pagination"></div> -->
+
+        <!-- If we need navigation buttons -->
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+
+        <!-- If we need scrollbar -->
+        <!-- <div class="swiper-scrollbar"></div> -->
+      </div>
+    </div>
+  </section>
+
+  <!-- end related product  -->
+
+
+
+
+  <!-- start footer  -->
+  <footer>
+    <div class="container">
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4">
+        <div class="col first-footer mb-3">
+          <img src="/imgs/logo-white.png " class="w-75" alt="logo">
+          <p class="text-white">
+            وجهتكم المثالية للتسوق عبر الإنترنت! نقدم مجموعة واسعة من المنتجات عالية الجودة،
+            تتضمن الأزياء، ومستحضرات التجميل، والإكسسوارات،
+            والأدوات المنزلية. نسعى لتلبية احتياجاتكم بأفضل الأسعار وخدمة العملاء المتميزة.
+          </p>
+          <ul class="navbar-nav text-white">
+            <li><i class="fa-solid fa-location-dot"></i>تركيا-اسطنبول</li>
+            <li><i class="fa-solid fa-phone"></i>33356678900</li>
+            <li><i class="fa-solid fa-envelope"></i>sana@gmail.com</li>
+          </ul>
+
+
+        </div>
+
+        <div class="col second-footer  mb-3">
+          <h3>أهم الروابط</h3>
+          <ul class="navbar-nav ">
+            <li><a href="">الرئيسية</a></li>
+            <li><a href="">من نحن</a></li>
+            <li><a href=""> اتصل بنا</a></li>
+            <li><a href=""> المنتجات</a></li>
+            <li><a href=""> الخصومات</a></li>
+          </ul>
+        </div>
+        <div class="col therd-footer  mb-3">
+          <h3>التصنيفات</h3>
+          <ul class="navbar-nav ">
+            <li><a href="">الحقائب</a></li>
+            <li><a href="">الاحذية</a></li>
+            <li><a href="">الأدوات المنزلية</a></li>
+            <li><a href="">المواد الغذائية</a></li>
+            <li><a href="">أدوات التجميل</a></li>
+            <li><a href=""> الألعاب</a></li>
+          </ul>
+        </div>
+        <div class="col fourth-footer  mb-3">
+          <h3>
+            النشرة البريدية
+          </h3>
+          <p>
+            احصل على أحدث الأخبار والعروض الحصرية من متجرنا مباشرة إلى بريدك الإلكتروني
+          </p>
+          <form action="">
+            <input type="text" placeholder="الرجاء ادخال البريد الالكتروني" class="form-control mb-3">
+            <button class="btn btn-danger w-100">اشترك</button>
+          </form>
+        </div>
+      </div>
+      <div class="row row-cols-1 row-cols-md-2 mt-3">
+        <div class="col">
+          <img src="/imgs/payments.png" alt="payments">
+        </div>
+        <div class="col d-flex justify-content-end">
+          <p class="text-white text-center">
+            جميع الحقوق محفوظه للمتجر 2025 $copy;
+
+          </p>
+        </div>
+
+      </div>
+  </footer>
+  <!-- end footer  -->
+
+
+
+
+
+
+  <!-- cart  -->
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="cart" aria-labelledby="offcanvasExample">
+    <div class="offcanvas-header">
+      <h5 class="offcanvas-title" id="cart">سلة المشتريات</h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body">
+
+      <div class="row row-cols-1 row-mini-card m-1">
+        <div class="col mini-card d-flex justify-content-between align-items-center ">
+          <img class="img-fluid w-25" src="/imgs/products/7.jpg" alt="">
+          <p>سامسونج S23</p>
+          <div class="btn-group btns-quantity-mini">
+            <button type="button" class="btn ">+</button>
+            <button type="button" class="btn ">1</button>
+            <button type="button" class="btn ">-</button>
+          </div>
+        </div>
+
+
+        <div class="col mini-card d-flex justify-content-between align-items-center ">
+          <img class="img-fluid w-25" src="/imgs/products/1.jpg" alt="">
+          <p>سامسونج S23</p>
+          <div class="btn-group btns-quantity-mini">
+            <button type="button" class="btn ">+</button>
+            <button type="button" class="btn ">1</button>
+            <button type="button" class="btn ">-</button>
+          </div>
+        </div>
+
+
+        <div class="col mini-card d-flex justify-content-between align-items-center ">
+          <img class="img-fluid w-25" src="/imgs/products/10.jpg" alt="">
+          <p>سامسونج S23</p>
+          <div class="btn-group btns-quantity-mini">
+            <button type="button" class="btn ">+</button>
+            <button type="button" class="btn ">1</button>
+            <button type="button" class="btn ">-</button>
+          </div>
+        </div>
+
+
+        <div class="col mini-card d-flex justify-content-between align-items-center ">
+          <img class="img-fluid w-25" src="/imgs/products/15.jpg" alt="">
+          <p>سامسونج S23</p>
+          <div class="btn-group btns-quantity-mini">
+            <button type="button" class="btn ">+</button>
+            <button type="button" class="btn ">1</button>
+            <button type="button" class="btn ">-</button>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="d-flex flex-column gap-3">
+        <p class="alert alert-danger p-3 my-3 text-center">مجموع المنتجات 250$ فقط لاغير</p>
+       <a href="cart.html"> <button class="btn btn-primary w-100">عرض السلة</button></a>
+        <button class="btn btn-danger w-100">اتمام الطلب</button>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- login  -->
+  <div class="offcanvas offcanvas-start" tabindex="-1" id="login" aria-labelledby="offcanvasExample">
+    <div class="offcanvas-header">
+      <h5 class="offcanvas-title" id="login">تسجيل الدخول</h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body">
+      <div class="mini-login">
+        <form>
+          <div class="mb-3">
+            <label for="email" class="form-label">اسم المستخدم او البريد</label>
+            <input type="email" class="form-control" id="email" aria-describedby="emailHelp">
+
+          </div>
+          <div class="mb-3">
+            <label for="password" class="form-label">كلمة المرور</label>
+            <input type="password" class="form-control" id="password">
+          </div>
+          <div class="mb-3 form-check">
+            <input type="checkbox" class="form-check-input" id="exampleCheck1">
+            <label class="form-check-label" for="exampleCheck1">تذكر بياناتي</label>
+          </div>
+          <button type="submit" class="btn btn-primary w-100">تسجيل الدخول</button>
+        </form>
+        <div class=" alert alert-danger my-3 text-center">
+          <a href=""> انقر هنا في حال نسيت كلمة المرور</a>
+        </div>
+        <div class="text-center mt-5">
+          <i class="fa-regular fa-user fa-5x"></i>
+          <p>لايوجد لديك حساب ؟</p>
+          <a href="" class="btn btn-danger w-100 text-white">انشاء حساب جديد</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+
+
+  <!-- <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.bundle.min.js" integrity="sha384-k6d4wzSIapyDyv1kpU366/PK5hCdSbCRGRCMv+eplOQJWyd1fbcAu9OCUj5zNLiq" crossorigin="anonymous"></script> -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+    integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="https://unpkg.com/isotope-layout@3/dist/isotope.pkgd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="js/bootstrap.js"></script>
+  <script src="js/script.js"></script>
+</body>
+
+</html>
